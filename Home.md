@@ -1,1 +1,3 @@
-Welcome to the metasmoke wiki!
+This is not the page you're looking for...
+
+For the actual home page, go [here](https://github.com/Charcoal-SE/metasmoke/wiki/API-Documentation).
