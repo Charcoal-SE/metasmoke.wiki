@@ -3,6 +3,8 @@ Metasmoke offers an API to access data in JSON format about posts, reasons, and 
 ## Getting Started
 To get started, you'll need an API key. No application can use the API without a key - you'll get a 403 response. To get a key, ping a metasmoke admin in chat - they'll be able to register one for you.
 
+Once you have your key, you should include it as the `key` query string parameter on **all requests** to the API.
+
 ## API Routes
 - Posts by ID
 - Post Feedback
