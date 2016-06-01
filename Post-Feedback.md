@@ -8,8 +8,6 @@ Post Feedback
 ### Description & Usage
 This route will give you details of all feedbacks on one post. Replace `:id` in the URL with the metasmoke post ID you're looking for, and all database fields for each feedback will be returned.
 
-You can use the `per_page` query string parameter to adjust how many results you get, up to a maximum of 100.
-
 This route is not paginated.
 
 ### Example
