@@ -2,7 +2,8 @@
 Posts by ID
 
 ### Route URL
-`/api/posts/:ids`
+
+    /api/posts/:ids
 
 ### Description & Usage
 This route allows you to retrieve data about posts by specifying their IDs. Replace `:ids` in the URL with a semicolon-delimited list of metasmoke post IDs, and all database fields on each post object will be returned.
