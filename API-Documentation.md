@@ -1,0 +1,11 @@
+Metasmoke offers an API to access data in JSON format about posts, reasons, and feedback. This is the documentation for said API.
+
+## Getting Started
+To get started, you'll need an API key. No application can use the API without a key - you'll get a 403 response. To get a key, ping a metasmoke admin in chat - they'll be able to register one for you.
+
+## API Routes
+- Posts by ID
+- Post Feedback
+- Post Reasons
+- Reasons by ID
+- Posts caught by reason
