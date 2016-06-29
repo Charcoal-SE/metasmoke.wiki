@@ -13,7 +13,7 @@ This route is not paginated.
 ### Example
 **Request:**
 
-    GET /api/post/20191/reasons
+    HTTP/1.1 GET /api/post/20191/reasons
 
 **Response:**
 
