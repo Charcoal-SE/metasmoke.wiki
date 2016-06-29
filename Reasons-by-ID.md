@@ -15,7 +15,7 @@ The `has_more` field in the response indicates if there are more results availab
 ### Example
 **Request:**
 
-    GET /api/reasons/47;67
+    HTTP/1.1 GET /api/reasons/47;67
 
 **Response:**
 
