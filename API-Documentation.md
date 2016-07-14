@@ -7,7 +7,8 @@ Once you have your key, you should include it as the `key` query string paramete
 
 ## API Routes
 - [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID)
+- [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL)
+- [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason)
 - [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback)
 - [Post Reasons](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Reasons)
 - [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID)
-- [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason)
