@@ -5,7 +5,8 @@ To get started, you'll need an API key. No application can use the API without a
 
 Once you have your key, you should include it as the `key` query string parameter on **all requests** to the API.
 
-## API Routes
+## API Read Routes
+- [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback)
 - [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID)
 - [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL)
 - [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason)
