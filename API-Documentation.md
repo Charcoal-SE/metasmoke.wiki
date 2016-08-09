@@ -13,3 +13,6 @@ Once you have your key, you should include it as the `key` query string paramete
 - [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback)
 - [Post Reasons](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Reasons)
 - [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID)
+
+## API Write Routes
+- [Create Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Create-Feedback)
