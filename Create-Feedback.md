@@ -11,6 +11,8 @@ This route allows an app to submit feedback through the API. There must be a met
 
 Specify the feedback type being added by using the `type` parameter. The `:id` parameter in the URL should be replaced with the metasmoke ID of the post; use the [posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL) route to get the metasmoke ID if you don't already have it.
 
+> **Heads up:** sending *any* type of positive feedback using this route will additionally blacklist the user with SmokeDetector.
+
 This route will return all feedback on the post targeted once it has completed adding the new feedback.
 
 ### Example
