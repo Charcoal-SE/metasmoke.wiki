@@ -1,4 +1,4 @@
-## Metasmoke can be a very useful tool for Users of Smoke Detector to further improve the handling of spam on the network. This is a list of help for things a normal Smoke Detector user can use metasmoke for:
+**Metasmoke can be a very useful tool for Users of Smoke Detector to further improve the handling of spam on the network. This is a list of help for things a normal Smoke Detector user can use metasmoke for:**
 
 
 ## Creating an account and getting started:
