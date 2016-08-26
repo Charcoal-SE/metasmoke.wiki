@@ -1,3 +1,3 @@
 In order to associate your metasmoke account with your stack exchange account, you need to use oAuth.
 
-After logging in to your metasmoke account at https://metasmoke.erwaysoftware.com/users/log_in you need to visit https://metasmoke.erwaysoftware.com/authentication/status where you can grant oAuth permission to share the user id and associated stack exchange accounts with metasmoke. This only needs to be done once.
+After logging in to your metasmoke account at https://metasmoke.erwaysoftware.com/users/sign_in, you need to visit https://metasmoke.erwaysoftware.com/authentication/status where you can grant oAuth permission to share the user id and associated stack exchange accounts with metasmoke. This only needs to be done once.
