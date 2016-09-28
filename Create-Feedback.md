@@ -58,3 +58,11 @@ This route will return all feedback on the post targeted once it has completed a
     ]
 
 (the response will also include the created feedback, which has been omitted here for brevity)
+
+### Smokey websocket
+> If you just want to use the route already, you don't need to read this section - it's just additional detail for the interested.
+
+This route also makes use of the metasmoke-Smokey websocket to communicate feedback back to SmokeDetector. Specifically, these cases cause a websocket message to be sent:
+
+- *any* type of true positive feedback will send a blacklist request (like `tpu-` with Smokey; the user will be blacklisted and all posts reported)
+- `naa` feedback gets sent back to Smokey to avoid the post being escalated to the Tavern for feedback
