@@ -7,7 +7,7 @@ Create Feedback
 
 ### Description & Usage
 
-This route allows an app to submit feedback through the API. There must be a metasmoke user logged in when the route is requested; requests to any write route without a user logged in will result in a 401 Unauthorized response. There is no OAuth solution offered; you simply need to send your users to `/users/sign_in` so that they can sign in.
+This route allows an app to submit feedback through the API. Your app must have passed through the OAuth flow for write routes (see [API documentation home](https://github.com/Charcoal-SE/metasmoke/wiki/API-Documentation)) and must have a valid write token; this token should be passed in the `token` query string parameter.
 
 Specify the feedback type being added by using the `type` parameter. The `:id` parameter in the URL should be replaced with the metasmoke ID of the post; use the [posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL) route to get the metasmoke ID if you don't already have it.
 
@@ -16,7 +16,7 @@ Specify the feedback type being added by using the `type` parameter. The `:id` p
 This route will return all feedback on the post targeted once it has completed adding the new feedback.
 
 ### Example
-**Request:**
+**Request** (key and token omitted):
 
     HTTP/1.1 POST /api/w/post/20191/feedback?type=tpu-
 
