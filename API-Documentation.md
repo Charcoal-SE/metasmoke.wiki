@@ -13,6 +13,7 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 - Send an AJAX GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token.
 
 ## API Read Routes
+- [Blacklisted Websites](https://github.com/Charcoal-SE/metasmoke/wiki/Blacklisted-Websites)
 - [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback)
 - [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID)
 - [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL)
@@ -20,6 +21,7 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 - [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback)
 - [Post Reasons](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Reasons)
 - [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID)
+- [Undeleted Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Undeleted-Posts)
 
 ## API Write Routes
 - [Create Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Create-Feedback)
