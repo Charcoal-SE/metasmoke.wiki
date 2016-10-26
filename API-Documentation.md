@@ -10,7 +10,7 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 
 - Send your user to `https://metasmoke.erwaysoftware.com/oauth/request?key=YOUR_KEY_HERE`
 - If the user authorizes your app, they'll be given a code to provide you. Ask them to enter that code, then:
-- Send an AJAX GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token.
+- Send an HTTP GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token.
 
 ## API Read Routes
 - [Blacklisted Websites](https://github.com/Charcoal-SE/metasmoke/wiki/Blacklisted-Websites)
