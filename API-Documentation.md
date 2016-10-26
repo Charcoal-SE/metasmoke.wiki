@@ -14,14 +14,18 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 
 ## API Read Routes
 - [Blacklisted Websites](https://github.com/Charcoal-SE/metasmoke/wiki/Blacklisted-Websites)
-- [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback)
-- [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID)
-- [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL)
-- [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason)
 - [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback)
 - [Post Reasons](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Reasons)
+- [Posts by Date Range](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Date-Range)
+- [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback)
+- [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID)
+- [Posts by Site](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Site)
+- [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL)
+- [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason)
 - [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID)
+- [Search Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Search-Posts)
 - [Undeleted Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Undeleted-Posts)
+- [Valid Feedback Types](https://github.com/Charcoal-SE/metasmoke/wiki/Valid-Feedback-Types)
 
 ## API Write Routes
 - [Create Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Create-Feedback)
