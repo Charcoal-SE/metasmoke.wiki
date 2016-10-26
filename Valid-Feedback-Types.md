@@ -6,7 +6,7 @@ Valid Feedback Types
     /api/post/:id/valid_feedback
 
 ### Description & Usage
-This route provides details of valid feedback types for a given post ID. This is an almost-constant value, but changes depending on whether the queried post is a question or an answer.
+This route provides details of valid feedback types for a given post ID. This is an almost-constant value, but changes depending on whether the queried post is a question or an answer: NAA-type feedback is valid for answers, but not questions.
 
 This route is not paginated.
 
