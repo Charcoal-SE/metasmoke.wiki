@@ -29,3 +29,4 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 
 ## API Write Routes
 - [Create Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Create-Feedback)
+- [Report Post](https://github.com/Charcoal-SE/metasmoke/wiki/Report-Post)
