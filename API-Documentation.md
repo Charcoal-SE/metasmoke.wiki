@@ -12,6 +12,8 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 - If the user authorizes your app, they'll be given a code to provide you. Ask them to enter that code, then:
 - Send an HTTP GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token.
 
+Write tokens do not expire and can be used to authorize as many requests as you need. If you get a 401 Unauthorized response when you included a write token, that token has likely been revoked by an administrator or by the user, and you need to go through OAuth again.
+
 ## API Read Routes
 - [Blacklisted Websites](https://github.com/Charcoal-SE/metasmoke/wiki/Blacklisted-Websites): `/api/blacklist`
 - [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback): `/api/post/:id/feedback`
