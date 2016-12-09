@@ -1,5 +1,3 @@
-> **Note:** This route is not yet active; calling it from an application will result in a 404 response. This notice will be removed when the route is activated.
-
 ### Route Name
 Blacklisted Websites
 
@@ -21,4 +19,15 @@ The `has_more` field in the response indicates if there are more results availab
 
 **Response:**
 
-*(Not yet available; will be provided when the route is activated.)*
+    {
+      "items": [
+        {
+          "id": 1,
+          "host": "spamspamspam.spam",
+          "is_active": true,
+          "created_at": "2016-07-20T19:18:23Z",
+          "updated_at": "2016-07-20T19:18:23Z"
+        }
+      ],
+      "has_more": false
+    }
