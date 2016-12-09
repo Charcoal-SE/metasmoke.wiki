@@ -19,7 +19,7 @@ The `has_more` field in the response indicates if there are more results availab
 
 **Response:**
 
-        {
+    {
         "items": [
             {
                 "id":15,
