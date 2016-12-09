@@ -5,6 +5,15 @@ To get started, you'll need an API key. No application can use the API without a
 
 Once you have your key, you should include it as the `key` query string parameter on **all requests** to the API.
 
+#### Filters
+The metasmoke API supports parameter-based filters (like the Stack Exchange API) so that you can filter a response down to only the fields you want.
+
+To create a filter, visit [metasmoke.erwaysoftware.com/api/filters](https://metasmoke.erwaysoftware.com/api/filters) and select the fields you want in the response. **Only select the fields you need.** Selecting fields from unrelated tables may break things.
+
+> **N.B.:** You *can* calculate filters yourself if you really want to, but you should have a thorough understanding of how to do so first. Ask ArtOfCode if you're unsure.
+
+Once you've got your filter, include it as the `filter` parameter on requests to the API that use it.
+
 #### Write Methods
 Write methods additionally require you to go through OAuth to get hold of a *write token*, which can be used to authorize the write request. You should follow this flow:
 
