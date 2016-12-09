@@ -1,5 +1,5 @@
 ### Route Name
-Posts by URL
+Posts by URLs
 
 ### Route URL
 
