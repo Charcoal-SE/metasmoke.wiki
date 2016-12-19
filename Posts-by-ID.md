@@ -20,47 +20,43 @@ The `has_more` field in the response indicates if there are more results availab
 **Response:**
 
     {
-        "items":[
+        "items": [
             {
-                "id":20191,
-                "title":"It is well known that you should",
-                "body":"<truncated>",
-                "link":"//drupal.stackexchange.com/questions/193526",
-                "post_creation_date":null,
-                "created_at":"2016-03-04T08:24:32.000Z",
-                "updated_at":"2016-03-04T08:29:54.000Z",
-                "site_id":86,
-                "user_link":"//drupal.stackexchange.com/u/58614",
-                "username":"Yusef Hamid",
-                "why":"Body - Position 417-433: musclegrowth.com\nPost - Link at end: http://masspmmusclegrowth.com/pearl-e-whites/\u003c/a\u003e",
-                "user_reputation":1,
-                "score":null,
-                "upvote_count":null,
-                "downvote_count":null,
-                "stack_exchange_user_id":15384,
-                "is_tp":true,
-                "is_fp":false
+                "id": 20192,
+                "title": "Poets preferably with an electric toothbrush",
+                "link": "//askubuntu.com/questions/741932",
+                "post_creation_date": null,
+                "created_at": "2016-03-04T08:24:36.000Z",
+                "user_link": "//askubuntu.com/u/514570",
+                "username": "Yusef Hamid",
+                "user_reputation": 1,
+                "score": null,
+                "is_tp": true,
+                "is_fp": false,
+                "is_naa": false,
+                "count_tp": 2,
+                "count_fp": 0,
+                "count_naa": 0,
+                "autoflagged": false
             },
             {
-                "id":20192,
-                "title":"Poets preferably with an electric toothbrush",
-                "body":"<truncated>",
-                "link":"//askubuntu.com/questions/741932",
-                "post_creation_date":null,
-                "created_at":"2016-03-04T08:24:36.000Z",
-                "updated_at":"2016-03-04T08:29:53.000Z",
-                "site_id":29,
-                "user_link":"//askubuntu.com/u/514570",
-                "username":"Yusef Hamid",
-                "why":"Body - Position 781-797: musclegrowth.com\nPost - Link at end: http://masspmmusclegrowth.com/pearl-e-whites/\u003c/a\u003e",
-                "user_reputation":1,
-                "score":null,
-                "upvote_count":null,
-                "downvote_count":null,
-                "stack_exchange_user_id":15385,
-                "is_tp":true,
-                "is_fp":false
+                "id": 20191,
+                "title": "It is well known that you should",
+                "link": "//drupal.stackexchange.com/questions/193526",
+                "post_creation_date": null,
+                "created_at": "2016-03-04T08:24:32.000Z",
+                "user_link": "//drupal.stackexchange.com/u/58614",
+                "username": "Yusef Hamid",
+                "user_reputation": 1,
+                "score": null,
+                "is_tp": true,
+                "is_fp": false,
+                "is_naa": false,
+                "count_tp": 2,
+                "count_fp": 0,
+                "count_naa": 0,
+                "autoflagged": false
             }
         ],
-        "has_more":false
+        "has_more": false
     }
