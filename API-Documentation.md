@@ -31,7 +31,7 @@ Write tokens do not expire and can be used to authorize as many requests as you 
 - [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback): `/api/posts/feedback`
 - [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID): `/api/posts/:ids`
 - [Posts by Site](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Site): `/api/posts/site`
-- [Posts by URL](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URL): `/api/posts/url`
+- [Posts by URLs](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URLs): `/api/posts/url`
 - [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason): `/api/reason/:id/posts`
 - [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID): `/api/reasons/:ids`
 - [Search Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Search-Posts): `/api/posts/search`
