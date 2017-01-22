@@ -1,1 +1,1 @@
-Accounts are now approved by default. If you abuse that, we'll take appropriate action. Otherwise, we operate on a trust-first system in this case.
+Accounts are now approved by default. If you abuse that, we'll take appropriate action. Otherwise, we operate on a trust-first system in this respect.
