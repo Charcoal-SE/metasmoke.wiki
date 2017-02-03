@@ -9,6 +9,7 @@
 * Things you can use your metasmoke account for
 * correcting your own invalid feedback
 * monitoring your feedback and invalid feedback rate
+* [Autoflagging](/Charcoal-SE/SmokeDetector/wiki/Autoflagging)
 
 
 ## Statistics and information:
