@@ -1,5 +1,7 @@
 Metasmoke offers an API to access data in JSON format about posts, reasons, and feedback. This is the documentation for said API.
 
+If you’re looking for the WebSocket API, go [here](https://github.com/Charcoal-SE/metasmoke/wiki/WebSocket-API).
+
 ## Getting Started
 To get started, you'll need an API key. No application can use the API without a key - you'll get a 403 response. To get a key, ping a metasmoke admin in chat - they'll be able to register one for you. Have a name in mind for your app - a name is necessary to register a key. You can edit it later, so it doesn't have to be final. Also make sure that you have an active metasmoke account - this allows the registering admin to tie the key to your account, giving you control of your app.
 
