@@ -22,10 +22,7 @@ This is sent when a channel has been subscribed to.
 ```json
 {
   "type": "confirm_subscription",
-  "identifier": "{
-    \"channel\": \"<channel name>\",
-    \"key\": \"<API Key>\"
-  }",
+  "identifier": "<subscription>",
 }
 ```
 
@@ -41,9 +38,33 @@ This is sent every 3 seconds to keep the socket alive.
 }
 ```
 
+## Feedback
+
+The `post_link` is the one that can be sent to the metasmoke API.
+`user_name` is the user’s **metasmoke** display name.
+`app_name` is the name of the app used to send the feedback (example: `"FDSC"`)
+`symbol` is a HTML representation of the appropriate symbol to display.
+
+```json
+{
+  "identifier": "<identifier>",
+  "message": {
+    "feedback": {
+      "post_link": "//stackoverflow.com/a/12345",
+      "feedback_type": "fp-",
+      "user_name": "J F",
+      "app_name": null,
+      "symbol": "\u0026#x2717;"
+    }
+  }
+}
+```
+
 # Messages Sent to metasmoke
 
 ## Subscription
+
+The `identifier` is sent as the `identifier` of all messages coming from this channel.
 
 ```json
 {
