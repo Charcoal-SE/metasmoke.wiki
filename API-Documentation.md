@@ -26,20 +26,20 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 Write tokens do not expire and can be used to authorize as many requests as you need. If you get a 401 Unauthorized response when you included a write token, that token has likely been revoked by an administrator or by the user, and you need to go through OAuth again.
 
 ## API Read Routes
-- [Blacklisted Websites](https://github.com/Charcoal-SE/metasmoke/wiki/Blacklisted-Websites): `/api/blacklist`
-- [Post Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Feedback): `/api/post/:id/feedback`
-- [Post Reasons](https://github.com/Charcoal-SE/metasmoke/wiki/Post-Reasons): `/api/post/:id/reasons`
-- [Posts by Date Range](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Date-Range): `/api/posts/between`
-- [Posts by Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Feedback): `/api/posts/feedback`
-- [Posts by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-ID): `/api/posts/:ids`
-- [Posts by Site](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Site): `/api/posts/site`
-- [Posts by URLs](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-URLs): `/api/posts/url`
-- [Posts caught by reason](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-caught-by-reason): `/api/reason/:id/posts`
-- [Reasons by ID](https://github.com/Charcoal-SE/metasmoke/wiki/Reasons-by-ID): `/api/reasons/:ids`
-- [Search Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Search-Posts): `/api/posts/search`
-- [Undeleted Posts](https://github.com/Charcoal-SE/metasmoke/wiki/Undeleted-Posts): `/api/posts/undeleted`
-- [Valid Feedback Types](https://github.com/Charcoal-SE/metasmoke/wiki/Valid-Feedback-Types): `/api/post/:id/valid_feedback`
+- [Blacklisted Websites](Blacklisted-Websites): `/api/blacklist`
+- [Post Feedback](Post-Feedback): `/api/post/:id/feedback`
+- [Post Reasons](Post-Reasons): `/api/post/:id/reasons`
+- [Posts by Date Range](Posts-by-Date-Range): `/api/posts/between`
+- [Posts by Feedback](Posts-by-Feedback): `/api/posts/feedback`
+- [Posts by ID](Posts-by-ID): `/api/posts/:ids`
+- [Posts by Site](Posts-by-Site): `/api/posts/site`
+- [Posts by URLs](Posts-by-URLs): `/api/posts/url`
+- [Posts caught by reason](Posts-caught-by-reason): `/api/reason/:id/posts`
+- [Reasons by ID](Reasons-by-ID): `/api/reasons/:ids`
+- [Search Posts](Search-Posts): `/api/posts/search`
+- [Undeleted Posts](Undeleted-Posts): `/api/posts/undeleted`
+- [Valid Feedback Types](Valid-Feedback-Types): `/api/post/:id/valid_feedback`
 
 ## API Write Routes
-- [Create Feedback](https://github.com/Charcoal-SE/metasmoke/wiki/Create-Feedback): `POST /api/w/post/:id/feedback`
-- [Report Post](https://github.com/Charcoal-SE/metasmoke/wiki/Report-Post): `POST /api/w/post/report`
+- [Create Feedback](Create-Feedback): `POST /api/w/post/:id/feedback`
+- [Report Post](Report-Post): `POST /api/w/post/report`
