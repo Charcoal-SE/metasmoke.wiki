@@ -1,5 +1,3 @@
-> **Note:** This route is not yet active; calling it from an application will result in a 404 response. This notice will be removed when the route is activated.
-
 ### Route Name
 Undeleted Posts
 
