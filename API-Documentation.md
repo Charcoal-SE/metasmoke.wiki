@@ -1,4 +1,4 @@
-Metasmoke offers an API to access data in JSON format about posts, reasons, and feedback. This is the documentation for said API.
+Metasmoke offers a JSON API to access data about posts, reasons, and feedback. This is the documentation for said API.
 
 If you’re looking for the WebSocket API, go [here](WebSocket-API).
 
