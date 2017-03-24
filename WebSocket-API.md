@@ -22,7 +22,7 @@ This is sent when a channel has been subscribed to.
 ```json
 {
   "type": "confirm_subscription",
-  "identifier": "<subscription>",
+  "identifier": "<subscription>"
 }
 ```
 
