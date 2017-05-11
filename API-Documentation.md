@@ -38,7 +38,9 @@ Write tokens do not expire and can be used to authorize as many requests as you 
 - [Reasons by ID](Reasons-by-ID): `/api/reasons/:ids`
 - [Search Posts](Search-Posts): `/api/posts/search`
 - [Undeleted Posts](Undeleted-Posts): `/api/posts/undeleted`
+- [Users](Users): `/api/users`
 - [Valid Feedback Types](Valid-Feedback-Types): `/api/post/:id/valid_feedback`
+
 
 ## API Write Routes
 - [Create Feedback](Create-Feedback): `POST /api/w/post/:id/feedback`
