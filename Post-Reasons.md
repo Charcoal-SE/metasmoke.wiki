@@ -34,5 +34,5 @@ The `has_more` field in the response indicates if there are more results availab
                 "inactive":false
             }
         ],
-        "has_more": false,
+        "has_more": false
     }
