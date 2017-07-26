@@ -19,7 +19,7 @@ The `has_more` field in the response indicates if there are more results availab
 
 **Response:**
 
-        {
+    {
         "items": [
             {
                 "id":16657,
@@ -54,5 +54,5 @@ The `has_more` field in the response indicates if there are more results availab
                 "updated_at":null
             }
         ],
-        "has_more": false,
+        "has_more": false
     }
