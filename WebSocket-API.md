@@ -1,85 +1,41 @@
-# Intro
+The metasmoke websocket API allows you to have events pushed to you as they happen, which is useful to avoid having to poll the HTTP API for changes. You can subscribe to events from any model by specifying which models you want to watch when you connect.
 
-<sup>**Note**: All JSON is formatted here. Where JSON is contained as a string value of a key, it is formatted. This is not the actual data sent.</sup>
+**Note:** I recommend you use an ActionCable client rather than trying to communicate directly with the websocket - the latter is *possible*, but AC is weird enough that you're better off letting someone else do that hard work for you. This documentation assumes you're using the ActionCable JS client.
 
-1. Connect to `wss://metasmoke.erwaysoftware.com/cable`
-1. When the socket is opened, you can send [subscriptions](#subscriptions)
+## Connection
+Create a consumer using your ActionCable client. The consumer is the underlying connection to the websocket.
 
-# Messages Received from metasmoke
-
-## Welcome
-
-This is sent when the socket is first opened.
-```json
-{
-  "type": "welcome"
-}
+```js
+const socket = ActionCable.createConsumer('wss://metasmoke.erwaysoftware.com/cable');
 ```
 
-## Confirm Subscription
+Using that consumer, you now need to create a subscription to the API channel. At this point, you need to specify both your API key, and which models you want to receive events from.
 
-This is sent when a channel has been subscribed to.
-```json
-{
-  "type": "confirm_subscription",
-  "identifier": "<subscription>"
-}
-```
-
-## Ping
-
-This is sent every 3 seconds to keep the socket alive.
-`message` is the current Unix time.
-
-```json
-{
-  "type": "ping",
-  "message": 12345678
-}
-```
-
-## Feedback
-
-The `post_link` is the one that can be sent to the metasmoke API.
-`user_name` is the user’s **metasmoke** display name.
-`app_name` is the name of the app used to send the feedback (example: `"FDSC"`)
-`symbol` is a HTML representation of the appropriate symbol to display.
-
-```json
-{
-  "identifier": "<identifier>",
-  "message": {
-    "feedback": {
-      "post_link": "//stackoverflow.com/a/12345",
-      "feedback_type": "fp-",
-      "user_name": "J F",
-      "app_name": null,
-      "symbol": "\u0026#x2717;"
-    }
+```js
+socket.subscriptions.create({channel: 'ApiChannel', key: 'abcdef012345', events: 'posts;feedbacks;flag_logs'}, {
+  received: function (message) {
+    console.log(message);
   }
-}
+});
 ```
 
-# Messages Sent to metasmoke
+With the subscription above, you will be sent an event every time a post, feedback, or flag log is created or updated.
 
-## Subscription
+## Events
+The full message sent to you by the websocket looks like this:
 
-The `identifier` is sent as the `identifier` of all messages coming from this channel.
+    {"identifier":"{\"channel\":\"ApiChannel\",\"key\":\"abcdef012345\",\"events\":\"announcements\"}","message":{"event_type":"create","event_class":"Announcement","object":{"id":8,"text":null,"expiry":null,"created_at":"2017-07-29T23:41:59.000Z","updated_at":"2017-07-29T23:41:59.000Z"}}}
 
-```json
+Your ActionCable client will most likely decode that for you, and just provide you with the event data itself, which looks like this:
+
+```js
 {
-  "command": "subscribe",
-  "identifier": "{
-    \"channel\": \"<channel>\",
-    \"key\": \"<API Key>\"
-  }"
+  event_type: 'create',
+  event_class: 'FlagLog',
+  object: { ... }
 }
 ```
-### Channels
 
-* `ApiChannel`: This is the one you probably want.  
-
-  example:
-  ```json
-  {"identifier": "{\"channel\":\"ApiChannel\",\"key\":\"<metasmoke API key>\"}", "command": "subscribe"}
-  ```
+ - The `event_type` parameter reflects what kind of event caused the message - a new object being created, or an existing object being updated.
+ - The `event_class` parameter is the model class name of the object concerned (such as `Post` or `FlagLog`).
+ - The `object` parameter is the object itself: all the fields from that object's database row, minus any sensitive data like API tokens.
