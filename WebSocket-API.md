@@ -21,6 +21,19 @@ socket.subscriptions.create({channel: 'ApiChannel', key: 'abcdef012345', events:
 
 With the subscription above, you will be sent an event every time a post, feedback, or flag log is created or updated.
 
+### Specifying event types
+With the example above, you will be sent all events for each model you specify - currently, that's creates and updates. You can optionally specify which events you want sent to you by including them in your subscription creation, using this syntax:
+
+```js
+socket.subscriptions.create({channel: 'ApiChannel', key: 'abcdef012345', events: 'statistics#create,update;posts#create'}, {
+  received: function (message) {
+    console.log(message);
+  }
+});
+```
+
+This example will result in you being sent events when a post is created, and when a statistic is created *or* updated.
+
 ## Events
 The full message sent to you by the websocket looks like this:
 
