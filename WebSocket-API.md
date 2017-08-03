@@ -12,7 +12,11 @@ const socket = ActionCable.createConsumer('wss://metasmoke.erwaysoftware.com/cab
 Using that consumer, you now need to create a subscription to the API channel. At this point, you need to specify both your API key, and which models you want to receive events from.
 
 ```js
-socket.subscriptions.create({channel: 'ApiChannel', key: 'abcdef012345', events: 'posts;feedbacks;flag_logs'}, {
+socket.subscriptions.create({
+  channel: 'ApiChannel',
+  key: 'abcdef012345',
+  events: 'posts;feedbacks;flag_logs'
+}, {
   received: function (message) {
     console.log(message);
   }
@@ -25,7 +29,11 @@ With the subscription above, you will be sent an event every time a post, feedba
 With the example above, you will be sent all events for each model you specify - currently, that's creates and updates. You can optionally specify which events you want sent to you by including them in your subscription creation, using this syntax:
 
 ```js
-socket.subscriptions.create({channel: 'ApiChannel', key: 'abcdef012345', events: 'statistics#create,update;posts#create'}, {
+socket.subscriptions.create({
+  channel: 'ApiChannel',
+  key: 'abcdef012345',
+  events: 'statistics#create,update;posts#create'
+}, {
   received: function (message) {
     console.log(message);
   }
