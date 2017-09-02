@@ -49,11 +49,11 @@ The full message sent to you by the websocket looks like this:
 
 Your ActionCable client will most likely decode that for you, and just provide you with the event data itself, which looks like this:
 
-```js
+```json
 {
-  event_type: 'create',
-  event_class: 'FlagLog',
-  object: { ... }
+  "event_type": "create",
+  "event_class": "FlagLog",
+  "object": { ... }
 }
 ```
 
