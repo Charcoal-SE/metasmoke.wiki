@@ -27,7 +27,7 @@ Steps in this section are taken from a [Digital Ocean tutorial](https://www.digi
 6. Navigate to the repository you just cloned
 7. Install a couple needed gems
 
-        gem install bundler next 
+        gem install bundler 
 
 8. Install the metasmoke bundles
 
