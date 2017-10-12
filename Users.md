@@ -37,7 +37,7 @@ Adding the option `role` query string parameter and providing one of the availab
             "stackexchange_chat_id": 73046,
             "meta_stackexchange_chat_id": 215468,
             "stackoverflow_chat_id": 1849664,
-            "stack_exchange_account_id": 1703573
+            "stack_exchange_account_id": 1703573,
             "moderator_sites": [
               {
                   "id": 1,
