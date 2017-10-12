@@ -20,6 +20,7 @@ Adding the option `role` query string parameter and providing one of the availab
  - developer
  - flagger
  - core
+ - smoke detector runner
 
 ### Example
 **Request:**
