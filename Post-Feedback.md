@@ -36,6 +36,8 @@ The `has_more` field in the response indicates if there are more results availab
                 "chat_user_id":null,
                 "created_at":null,
                 "updated_at":null
+                "api_key_id": 15,
+                "chat_host": null
             },
             {
                 "id":16662,
@@ -52,6 +54,8 @@ The `has_more` field in the response indicates if there are more results availab
                 "chat_user_id":null,
                 "created_at":null,
                 "updated_at":null
+                "api_key_id": 15,
+                "chat_host": null
             }
         ],
         "has_more": false
