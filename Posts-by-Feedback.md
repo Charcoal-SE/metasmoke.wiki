@@ -40,7 +40,12 @@ The `has_more` field in the response indicates if there are more results availab
                 "downvote_count":null,
                 "stack_exchange_user_id":null,
                 "is_tp":true,
-                "is_fp":false
+                "is_fp":false,
+                "is_naa": false,
+                "revision_count": 1,
+                "deleted_at": "2017-10-12T20:37:24.000Z",
+                "smoke_detector_id": 18,
+                "autoflagged": false
             },
             {
                 "id":674,
@@ -60,7 +65,12 @@ The `has_more` field in the response indicates if there are more results availab
                 "downvote_count":null,
                 "stack_exchange_user_id":null,
                 "is_tp":true,
-                "is_fp":false
+                "is_fp":false,
+                "is_naa": false,
+                "revision_count": 1,
+                "deleted_at": null,
+                "smoke_detector_id": 18,
+                "autoflagged": false
             }
         ],
         "has_more":true
