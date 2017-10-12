@@ -20,4 +20,19 @@ The `has_more` field in the response indicates if there are more results availab
 
 **Response:**
 
-*(Not yet available; will be provided when the route is activated.)*
+    {
+        "id": 88844,
+        "title": "Should I switch/rollover my IRA to a Gold IRA at Regal Assets?",
+        "body": "<truncated>",
+        "link": "//money.stackexchange.com/a/86039",
+        "site_id": 31,
+        "user_link": "https://money.stackexchange.com/users/63591/viktor",
+        "username": "Viktor",
+        "why": "Body - Position 203-214: wixsite.com, Position 275-286: wixsite.com Post - Keyword *visit my blog* with link <a href="https://goldirainvestments3.wixsite.com/blog"",
+        "user_reputation": 1,
+        "stack_exchange_user_id": 77713,
+        "is_tp": false,
+        "is_fp": false,
+        "is_naa": false,
+        "deleted_at": null
+    }
