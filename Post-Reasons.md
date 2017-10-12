@@ -27,7 +27,7 @@ Passing a blank filter (by appending `?filter=` to the the URL) will result in a
                 "id":15,
                 "reason_name":"Link at end of body",
                 "last_post_title":"VitaPulse by Princeton Vitamins is evidently",
-                "inactive":false
+                "inactive":false,
                 "weight": 50,
                 "maximum_weight": null
             },
@@ -35,7 +35,7 @@ Passing a blank filter (by appending `?filter=` to the the URL) will result in a
                 "id":35,
                 "reason_name":"Pattern-matching website in body",
                 "last_post_title":"VitaPulse by Princeton Vitamins is evidently",
-                "inactive":false
+                "inactive":false,
                 "weight": 50,
                 "maximum_weight": null
             }
