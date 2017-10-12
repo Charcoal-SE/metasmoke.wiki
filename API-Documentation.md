@@ -41,6 +41,7 @@ Write tokens do not expire and can be used to authorize as many requests as you 
 - [Undeleted Posts](Undeleted-Posts): `/api/posts/undeleted`
 - [Users](Users): `/api/users`
 - [Valid Feedback Types](Valid-Feedback-Types): `/api/post/:id/valid_feedback`
+- [Smoke Detectors](Smoke-Detectors): `/api/smoke_detectors`
 
 
 ## API Write Routes
