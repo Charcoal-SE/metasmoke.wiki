@@ -49,7 +49,7 @@ Passing a blank filter (by appending `?filter=` to the the URL) will result in a
             "downvote_count":null,
             "stack_exchange_user_id":15384,
             "is_tp":true,
-            "is_fp":false
+            "is_fp":false,
             "is_naa": false,
             "revision_count": 0,
             "deleted_at": null,
