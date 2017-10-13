@@ -6,7 +6,7 @@ Detailed Time to Deletion
     /api/stats/detailed_ttd
 
 ### Description & Usage
-This route allows you to view data about the average time to deletion for posts during each hour of the day, given that the posts were marked as spam and determined to be true positives. 
+This route allows you to view data about the average time to deletion (in seconds) for posts during each hour of the day, given that the posts were marked as spam and determined to be true positives. 
 
 The response shows three groups of "flags", which correspond to post creation dates:
 - "0 flags": post created before 1/1/2017
