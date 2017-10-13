@@ -21,6 +21,8 @@ In each case, replace the site and post ID with the correct values for your targ
 
 This route supports both GET and POST requests, for the event that your list of URLs is too long for a GET.
 
+Passing a blank filter (by appending ?filter= to the the URL) will result in all fields being displayed.
+
 ### Example
 **Request:**
 
