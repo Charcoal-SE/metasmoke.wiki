@@ -21,7 +21,7 @@ In each case, replace the site and post ID with the correct values for your targ
 
 This route supports both GET and POST requests, for the event that your list of URLs is too long for a GET.
 
-Passing a blank filter (by appending ?filter= to the the URL) will result in all fields being displayed.
+Passing a blank filter (by appending `?filter=` to the the URL) will result in all fields being displayed.
 
 ### Example
 **Request:**
@@ -50,6 +50,32 @@ Passing a blank filter (by appending ?filter= to the the URL) will result in all
             "stack_exchange_user_id":15384,
             "is_tp":true,
             "is_fp":false
+            "is_naa": false,
+            "revision_count": 0,
+            "deleted_at": null,
+            "smoke_detector_id": null,
+            "autoflagged": {
+                "flagged": false,
+                "names": [],
+                "users": [],
+            },
+            "count_tp": 2,
+            "count_fp": 0,
+            "count_naa": 0,
+            "manual_flags": {
+                "users": [],
+            },
+            "feedbacks": [
+              {
+                "feedback_type": "tpu-",
+                "user_name": "Ferrybig"
+              },
+              {
+                "feedback_type": "tpu-",
+                "user_name": "JamesENL"
+              }
+            ],
+            "reason_weight": 196
         }],
         "has_more": false
     }
