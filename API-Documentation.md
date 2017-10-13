@@ -43,6 +43,7 @@ Write tokens do not expire and can be used to authorize as many requests as you 
 - [Valid Feedback Types](Valid-Feedback-Types): `/api/post/:id/valid_feedback`
 - [Smoke Detectors](Smoke-Detectors): `/api/smoke_detectors`
 - [Spam Last Week](Spam-Last-Week): `/api/stats/last_week`
+- [Detailed Time to Deletion](Detailed-Time-to-Deletion): `api/stats/detailed_ttd`
 
 
 ## API Write Routes
