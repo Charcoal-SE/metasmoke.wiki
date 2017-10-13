@@ -13,6 +13,8 @@ This route is a unification of a number of other routes, including [Posts by Fee
 - [`to_date`](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Date-Range)
 - [`site`](https://github.com/Charcoal-SE/metasmoke/wiki/Posts-by-Site)
 
+Please note that using the Search Posts route with `site` parameter is different than using the Posts by Site route: the Search Posts route with `site` parameter (`api/posts/search?site=`) must exclude https:// from the passed value, but the Posts by Site route and parameter (`api/posts/site?site=`) must include https:// in the passed value. Otherwise, the query will not yield any results.
+
 You can use the `per_page` query string parameter to adjust how many results you get, up to a maximum of 100.
 
 The `has_more` field in the response indicates if there are more results available than have been returned in this result set; use the `page` query string parameter to get the next page of results. `?page=1` will return the first page; `?page=2` the second, and so on.
