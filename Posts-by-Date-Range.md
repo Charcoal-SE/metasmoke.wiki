@@ -44,7 +44,11 @@ The `has_more` field in the response indicates if there are more results availab
                 "stack_exchange_user_id":37865,
                 "is_tp":true,
                 "is_fp":false,
-                "is_naa":false
+                "is_naa":false,
+                "revision_count": null,
+                "deleted_at": "2016-10-26T14:04:22.000Z",
+                "smoke_detector_id": null,
+                "autoflagged": false
             },
             {
                 "id":44809,
@@ -65,7 +69,11 @@ The `has_more` field in the response indicates if there are more results availab
                 "stack_exchange_user_id":37864,
                 "is_tp":true,
                 "is_fp":false,
-                "is_naa":false
+                "is_naa":false,
+                "revision_count": null,
+                "deleted_at": "2016-10-26T14:00:43.000Z",
+                "smoke_detector_id": null,
+                "autoflagged": false
             },
             {
                 "id":44808,
@@ -86,7 +94,11 @@ The `has_more` field in the response indicates if there are more results availab
                 "stack_exchange_user_id":37863,
                 "is_tp":false,
                 "is_fp":false,
-                "is_naa":false
+                "is_naa":false,
+                "revision_count": null,
+                "deleted_at": "2016-10-26T14:02:17.000Z",
+                "smoke_detector_id": null,
+                "autoflagged": false
             }
         ],
         "has_more":true
