@@ -18,6 +18,14 @@ To create a filter, visit [metasmoke.erwaysoftware.com/api/filters](https://meta
 
 Once you've got your filter, include it as the `filter` parameter on requests to the API that use it.
 
+You may sometimes need to pass a blank filter (by appending `?filter=` to the the URL) for all fields to be displayed.
+
+#### Results
+
+You can use the `per_page` query string parameter to adjust how many results you get, up to a maximum of 100.
+
+The `has_more` field in the response indicates if there are more results available than have been returned in this result set; use the `page` query string parameter to get the next page of results. `?page=1` will return the first page; `?page=2` the second, and so on.
+
 #### Write Methods
 Write methods additionally require you to go through OAuth to get hold of a *write token*, which can be used to authorize the write request. You should follow this flow:
 
