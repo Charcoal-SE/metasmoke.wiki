@@ -80,7 +80,7 @@ If there are any `adapter: sqlite3` databases in there, remove them if you don't
 
 17. You need to have Redis up and running, too.
 
-        apt-get install -y redis-server
+        sudo apt-get install -y redis-server
 
 If you are unable to find Redis for your platform (because you are on something older or just different than a reasonably recent Ubuntu or Debian), see their installation instructions at https://redis.io/download#installation
 
