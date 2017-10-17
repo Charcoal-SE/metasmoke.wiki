@@ -72,30 +72,38 @@ Steps in this section are taken from a [Digital Ocean tutorial](https://www.digi
           host: 127.0.0.1
           port: 3306
 
+If there are any `adapter: sqlite3` databases in there, remove them if you don't need them, or convert them to `adapter: mysql2`.
+
 16. Copy the sample configuration to `config.yml`
 
         cp config.sample.yml config.yml
 
-17. Time to set up the metasmoke database. Navigate back to the metasmoke root directory (you are probably in `metasmoke/config` right now)
+17. You need to have Redis up and running, too.
+
+        apt-get install -y redis-server
+
+If you are unable to find Redis for your platform (because you are on something older or just different than a reasonably recent Ubuntu or Debian), see their installation instructions at https://redis.io/download#installation
+
+18. Time to set up the metasmoke database. Navigate back to the metasmoke root directory (you are probably in `metasmoke/config` right now)
 
         rails db:create
         rails db:schema:load
         rails db:seed 
 
-18. Update nodejs
+19. Update nodejs
 
         curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
         sudo apt-get install nodejs 
 
-19. Yarn needs to be installed to properly serve the web content
+20. Yarn needs to be installed to properly serve the web content
 
         curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
         echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
         sudo apt-get update && sudo apt-get install yarn
         yarn install
 
-20. Start the local server
+21. Start the local server
 
         foreman start
 
-21. Your local instance of metasmoke is now on http://localhost:5000
+22. Your local instance of metasmoke is now on http://localhost:5000
