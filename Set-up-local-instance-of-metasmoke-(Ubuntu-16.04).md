@@ -107,3 +107,14 @@ If you are unable to find Redis for your platform (because you are on something 
         foreman start
 
 22. Your local instance of metasmoke is now on http://localhost:5000
+
+To actually use it, you'll want to use the "Sign up" button in the web UI to create a local user, then assign admin and developer roles to this first user from the console:
+
+        rails c
+
+At the `irb` prompt, type
+
+        User.first.add_role(:admin)
+        User.first.add_role(:developer)
+
+(There will be a significant amount of output from Rails after each of these commands, showing how the roles table is updated with a new role, and then the user is assigned this role.)
