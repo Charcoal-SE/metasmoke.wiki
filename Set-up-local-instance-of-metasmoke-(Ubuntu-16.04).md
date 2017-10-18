@@ -78,6 +78,8 @@ If there are any `adapter: sqlite3` databases in there, remove them if you don't
 
         cp config.sample.yml config.yml
 
+If you want integrations to work, you will need to update the file with real credentials for SES, Github, and/or StackExchange.  The redirect URLs in the Stack Exchange settings should point back to your instance.
+
 17. You need to have Redis up and running, too.
 
         sudo apt-get install -y redis-server
