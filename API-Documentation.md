@@ -34,6 +34,8 @@ Write methods additionally require you to go through OAuth to get hold of a *wri
 Write tokens do not expire and can be used to authorize as many requests as you need. If you get a 401 Unauthorized response when you included a write token, that token has likely been revoked by an administrator or by the user, and you need to go through OAuth again.
 
 ## API Read Routes
+- [Domain Tags](Domain-Tags): `/api/domains/:id/tags`
+- [Post Domains](Post-Domains): `/api/post/:id/domains`
 - [Post Feedback](Post-Feedback): `/api/post/:id/feedback`
 - [Post Reasons](Post-Reasons): `/api/post/:id/reasons`
 - [Posts by Date Range](Posts-by-Date-Range): `/api/posts/between`
@@ -53,5 +55,6 @@ Write tokens do not expire and can be used to authorize as many requests as you 
 
 
 ## API Write Routes
+- [Add Domain Tag](Add-Domain-Tag): `POST /api/w/domains/:id/add_tag`
 - [Create Feedback](Create-Feedback): `POST /api/w/post/:id/feedback`
 - [Report Post](Report-Post): `POST /api/w/post/report`
