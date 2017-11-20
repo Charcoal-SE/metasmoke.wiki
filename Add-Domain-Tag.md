@@ -2,7 +2,7 @@
 Add Domain Tag
 
 ### Route URL
-    POST /api/w/domain/:id/add_tag
+    POST /api/w/domains/:id/add_tag
 
 ### Description & Usage
 This route allows you to programmatically add a domain tag to a domain record. Specify the tag to add using the `tag` parameter; if the tag doesn't already exist, it will be created.
