@@ -1,7 +1,7 @@
 This page contains documentation for **version 2.0** of the metasmoke API. If that's not what you're expecting, you're in the wrong place.
 
 ### Authentication
-Like 1.0, you need a key to access the API. Ping an admin to get one if you don't already have one. If you've previously been given a key but no longer have it, you should be able to access it at https://metasmoke.erwaysoftware.com/api/keys/mine.
+Like 1.0, you need a key to access the API. Ping an admin to get one if you don't already have one. If you've previously been given a key but no longer have it, you should be able to access it at <https://metasmoke.erwaysoftware.com/api/keys/mine>.
 
 For write authentication, the same flow applies as for v1:
  - Send your user to `https://metasmoke.erwaysoftware.com/oauth/request?key=YOUR_KEY_HERE`.
@@ -9,7 +9,7 @@ For write authentication, the same flow applies as for v1:
  - Send a HTTP GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token. Include this as the `token` parameter on any requests that require it.
 
 ### Filters
-Filters have been totally reworked in V2 of the API; they really were that terrible in v1. Again, visit https://metasmoke.erwaysoftware.com/api/filters to create a filter, and include it as the `filter` parameter on any requests you need it for.
+Filters have been totally reworked in V2 of the API; they really were that terrible in v1. Again, visit <https://metasmoke.erwaysoftware.com/api/filters> to create a filter, and include it as the `filter` parameter on any requests you need it for.
 
 Filters are _not quite_ immutable. If the server configuration remains the same, then the same filter will always represent the same fields. However, if the server configuration changes - such as to add a new field to the API - then filters will also change. If you're getting an SQL error on your requests, this is probably the cause - go recalculate your filters.
 
@@ -41,7 +41,7 @@ Routes marked with [W] are write routes; you must use a POST request and present
 `/api/v2.0/tags/name/:name` | List tags with a name of `name`.
 `/api/v2.0/tags/:id/domains` | List domains associated with the tag identified by `id`.
 **Feedbacks** |
-`/api/v2.0/feedback` | List all feedbacks.
+`/api/v2.0/feedbacks` | List all feedbacks.
 `/api/v2.0/feedbacks/post/:id` | List feedbacks on the post identified by `id`.
 `/api/v2.0/feedbacks/user/:id` | List feedbacks created by user `id`.
 `/api/v2.0/feedbacks/app/:id` | List feedbacks created from the app identified by `id`.
