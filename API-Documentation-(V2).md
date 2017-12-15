@@ -57,6 +57,7 @@ Routes marked with [W] are write routes; you must use a POST request and present
 `/api/v2.0/posts/:ids` | List posts identified by their IDs. `ids` is a comma-separated list of IDs.
 `/api/v2.0/posts/:id/reasons` | List the reasons associated with the post identified by `id`.
 `/api/v2.0/posts/:id/domains` | List the domains associated with the post identified by `id`.
+`/api/v2.0/posts/:id/flags` | List flags cast (auto and manual) on the post identified by `id`.
 `/api/v2.0/posts/:id/flag` | [W] Cast a spam flag on the post identified by `id`. Requires reviewer role.
 **Reasons** |
 `/api/v2.0/reasons` | List all reasons.
@@ -68,3 +69,5 @@ Routes marked with [W] are write routes; you must use a POST request and present
 `/api/v2.0/domains` | List all spam domains.
 `/api/v2.0/domains/:id/posts` | List posts that contain the domain identified by `id`.
 `/api/v2.0/domains/:id/tags/add` | [W] Add a tag to a domain. Requires params: `tag`. Requires core role.
+**Users** |
+`/api/v2.0/users` | List all users.
