@@ -36,9 +36,10 @@ You can calculate filters programmatically if you wish: send a POST request to `
 Routes marked with [W] are write routes; you must use a POST request and present a write token for these routes.
 
 <table>
-<tbody>
 <thead>
 <tr><td><strong>Path</strong></td><td><strong>Description</strong></td></tr>
+</thead>
+<tbody>
 <tr><td><strong>Announcements</strong></td><td></td></tr>
 <tr><td><code>/api/v2.0/announcements </code></td><td><details><summary> List all announcements.</summary><p>Available tables: <code>announcements</code><br>
 Output format:</p>
