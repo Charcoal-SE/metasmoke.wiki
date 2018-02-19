@@ -104,11 +104,15 @@ If you are unable to find Redis for your platform (because you are on something 
         sudo apt-get update && sudo apt-get install yarn
         yarn install
 
-21. Start the local server
+21. Install WebPacker
+
+        bundle exec rake webpacker:install
+
+22. Start the local server
 
         foreman start
 
-22. Your local instance of metasmoke is now on http://localhost:5000
+23. Your local instance of metasmoke is now on http://localhost:5000
 
 To actually use it, you'll want to use the "Sign up" button in the web UI to create a local user, then assign admin and developer roles to this first user from the console:
 
