@@ -32,6 +32,11 @@ You can calculate filters programmatically if you wish: send a POST request to `
 
 > _You_ may _also include the filter-generation logic directly in your application if you really want; it's less complex than v1's, so that's not too much of a liability. Bear in mind, however, that if the metasmoke implementation changes you will need to push out an update to your implementation to match._
 
+### Pagination
+Responses from the API are paginated (that is, a long list of results will be split into pages and only the first page of results returned; further pages may be fetched by additional requests specifying a page number). The `has_more` field in the response indicates whether or not more pages are available beyond the current page.
+
+The default page size is 10 items; you can control this using the `per_page` parameter. To fetch pages beyond 1, specify the requested page number in the `page` parameter.
+
 ## Routes
 Routes marked with [W] are write routes; you must use a POST request and present a write token for these routes.
 
