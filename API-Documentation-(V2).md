@@ -16,7 +16,7 @@ Scroll down for docs.
 This page contains documentation for **version 2.0** of the metasmoke API. If that's not what you're expecting, you're in the wrong place.
 
 ### Authentication
-Like 1.0, you need a key to access the API. Ping an admin to get one if you don't already have one. If you've previously been given a key but no longer have it, you should be able to access it at <https://metasmoke.erwaysoftware.com/api/keys/mine>.
+Like 1.0, you need a key to access the API. Ping an admin to get one if you don't already have one. If you've previously been given a key but no longer have it, you should be able to access it at <https://metasmoke.erwaysoftware.com/admin/keys/mine>.
 
 For write authentication, the same flow applies as for v1:
  - Send your user to `https://metasmoke.erwaysoftware.com/oauth/request?key=YOUR_KEY_HERE`.
