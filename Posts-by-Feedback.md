@@ -72,22 +72,3 @@ This route provides a list of posts that have a specified feedback type on them.
         ],
         "has_more":true
     }
-
-### Valid Type options
-
-A summary of *all* `type`s that Meta Smoke has ever seen was [posted](http://chat.stackexchange.com/transcript/message/33128805#33128805) on Oct. 25, 2016. However, not all of these are really useful. The most common `type` values are (in descending order of usage, and anything seen over 100 times since the post linked above):
-
- - `tpu-`
- - `tp`
- - `fp-`
- - `fp`
- - `naa-`
- - `trueu-`
- - `tpu`
- - `naa`
- - `tp-`
- - `ignore-`
- - `fpu-`
- - `trueu`
- - `Ambiguous`  
- - `ignore`
