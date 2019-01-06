@@ -115,6 +115,12 @@ Then, build the module:
 
 Now you've built everything you'll need for redis. We'll come back to run it in a later step.
 
+## Getting a data dump
+
+This step is technically optional, but metasmoke will not work correctly without it. You really should use both a database dump and a redis dump when getting a metasmoke instance set up.
+
+Download a redis dump from https://metasmoke.erwaysoftware.com/dumps, and unzip it to `"#{Rails.root}/dump.rdb"`. That's where redis will look for it, in the root of your rails app with the name "dump.rdb".
+
 ## Adding redis to PATH (optional)
 
 You may want to add `redis-git/src/redis-cli` and `redis-git/src/redis-server` to your PATH variable so that you can run the correct version of the CLI/server without prefixing it with all that mess. This step is fully optional, just makes your life easier if you're working closely with redis.
