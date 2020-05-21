@@ -18,7 +18,7 @@ This page contains documentation for **version 2.0** of the metasmoke API. If th
 ### Authentication
 Like 1.0, you need a key to access the API. Ping an admin to get one if you don't already have one. If you've previously been given a key but no longer have it, you should be able to access it at <https://metasmoke.erwaysoftware.com/admin/keys/mine>.
 
-For write authentication, the same flow applies as for v1:
+For write authentication, the same flow applies as for v1. **You don't need to do this if you only want to read data!**
  - Send your user to `https://metasmoke.erwaysoftware.com/oauth/request?key=YOUR_KEY_HERE`.
  - If the user authorizes your app, they will be given a code to provide you. Ask them to enter this code, then:
  - Send a HTTP GET request to `https://metasmoke.erwaysoftware.com/oauth/token?key=YOUR_KEY_HERE&code=THEIR_CODE_HERE`. The response is a JSON object containing one key, `token`, the value of which is your write token. Include this as the `token` parameter on any requests that require it.
