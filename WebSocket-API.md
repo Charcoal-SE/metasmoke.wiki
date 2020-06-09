@@ -15,7 +15,7 @@ Using that consumer, you now need to create a subscription to the API channel. A
 socket.subscriptions.create({
   channel: 'ApiChannel',
   key: 'abcdef012345',
-  events: 'posts;feedbacks;flag_logs'
+  events: 'posts;feedbacks,flag_logs'
 }, {
   received: function (message) {
     console.log(message);
