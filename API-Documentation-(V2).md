@@ -39,6 +39,7 @@ The default page size is 10 items; you can control this using the `per_page` par
 
 ## Routes
 Routes marked with [W] are write routes; you must use a POST request and present a write token for these routes.
+One must present a metasmoke key for all routes. For GET routes, the key need to be in the query string. For POST routes, the key can be either in the body or in the query string.
 
 <table>
 <thead>
