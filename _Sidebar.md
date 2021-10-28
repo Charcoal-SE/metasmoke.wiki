@@ -5,3 +5,5 @@
 **[WebSocket API Documentation](WebSocket-API)**
 
 **[Setting up an instance](https://github.com/Charcoal-SE/metasmoke/wiki/Set-up-local-instance-of-metasmoke-(Linux-macOS-Windows-WSL---v16170))**
+
+**[FAQ: Search](https://github.com/Charcoal-SE/metasmoke/wiki/FAQ:-search)**
